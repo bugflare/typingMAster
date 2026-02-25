@@ -9,3 +9,13 @@ listwords = [
 random.shuffle(listwords)
 counter_correct = 0
 counter_wrong = 0
+
+for word in listwords:
+    print(f"Type this word: {word}")
+    user_input = input("Type: ")
+    if user_input == word:
+        print("Correct!")
+        counter_correct += 1
+    else:
+        print("Incorrect...")
+        counter_wrong += 1
