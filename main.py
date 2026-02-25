@@ -19,3 +19,6 @@ for word in listwords:
     else:
         print("Incorrect...")
         counter_wrong += 1
+
+print(f"Correct: {counter_correct} | Incorrect: {counter_wrong}")
+print(f"Accuracy: {(counter_correct/15)*100}%")
